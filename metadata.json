@@ -1,0 +1,8 @@
+{
+  "name": "Orbit Delivery",
+  "description": "Interactive 3D globe and articulated semi-truck delivery hero.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
